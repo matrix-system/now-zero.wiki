@@ -16,7 +16,37 @@ readme里面讲了，如果虚拟机增强功能安装失败了，可以百度�
 所以思路应该变成vmbox + ubuntu + docker/k8s + ros..., 就是将应用都安装在容器里面。^_^**
 ***
 
-
+（学东东好难，本来搞ROS的，结果得先学习docker，工欲善其事，必先利其器）
 2、学习一下docker/k8s
+2.1 学习docker
+分享两个网址：
+入门到精通：https://yeasy.gitbook.io/docker_practice/
+如何安装（上面的网址也讲了如何安装，但是这个更清楚）：https://phoenixnap.com/kb/install-docker-on-ubuntu-20-04
+所以根据第二个网址，选择了安装ubuntu20.04 默认的。
+
+再就是看到docker-io、docker-ce、docker-engine，是不同机构维护命名不同而已，不要纠结，docker版本能匹配就好。
+
+2.2 docker入门啦
+> 安装：
+> _sudo apt-get remove docker docker-engine docker.io_
+> sudo apt install docker.io
+搞定。。。。
+
+启动和配置
+sudo systemctl start docker
+sudo systemctl enable docker
+
+sudo groupadd docker
+sudo usermod -aG docker [user]  （making sure to replace [user] with your username)
+
+2.3概念
+-镜像
+-容器
+-仓库
+
+算了自己看书吧，容器基础的就不写了，我就自己研究了。https://yeasy.gitbook.io/docker_practice/
+如果发现更好的书，再补充。
+
+
 
 
