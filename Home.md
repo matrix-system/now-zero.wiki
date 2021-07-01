@@ -17,8 +17,11 @@ readme里面讲了，如果虚拟机增强功能安装失败了，可以百度�
 ***
 
 （学东东好难，本来搞ROS的，结果得先学习docker，工欲善其事，必先利其器）
+
 2、学习一下docker/k8s
+
 2.1 学习docker
+
 分享两个网址：
 入门到精通：https://yeasy.gitbook.io/docker_practice/
 如何安装（上面的网址也讲了如何安装，但是这个更清楚）：https://phoenixnap.com/kb/install-docker-on-ubuntu-20-04
@@ -29,15 +32,15 @@ readme里面讲了，如果虚拟机增强功能安装失败了，可以百度�
 2.2 docker入门啦
 > 安装：
 > _sudo apt-get remove docker docker-engine docker.io_
-> sudo apt install docker.io
+> _sudo apt install docker.io_
 搞定。。。。
 
 启动和配置
-sudo systemctl start docker
-sudo systemctl enable docker
+_sudo systemctl start docker_
+_sudo systemctl enable docker_
 
-sudo groupadd docker
-sudo usermod -aG docker [user]  （making sure to replace [user] with your username)
+_sudo groupadd docker_
+_sudo usermod -aG docker [user]  （making sure to replace [user] with your username)_
 
 2.3概念
 
