@@ -40,6 +40,7 @@ sudo groupadd docker
 sudo usermod -aG docker [user]  （making sure to replace [user] with your username)
 
 2.3概念
+
 -镜像
 -容器
 -仓库
